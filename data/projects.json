@@ -9,6 +9,31 @@
   ],
   "projects": [
     {
+      "id": "proofline",
+      "name": "Proofline",
+      "summary": "A verification dashboard and MCP server for Kane CLI: each acceptance criterion in a product requirements document becomes a tile that turns green or red as Kane proves it, with evidence, drift detection, and a hashed artifact manifest.",
+      "categories": [
+        "Tools",
+        "Agents"
+      ],
+      "event": "KaneCLI Online Hackathon",
+      "eventType": "Online hackathon",
+      "eventUrl": "https://www.kaneclihack.sh/",
+      "submissionUrl": "https://www.kaneclihack.sh/o/p/mackenzie-o-brien-2",
+      "videoUrl": "https://youtu.be/Mx9uqxjmwLM",
+      "date": "2026-11-26",
+      "dateLabel": "Nov 12–26, 2026",
+      "dateBasis": "official event window Nov 12–26, 2026; the submission page lists the project as shipped Nov 26, 2026",
+      "verified": true,
+      "image": "assets/img/p-proofline.jpg",
+      "links": {
+        "repo": "https://github.com/mso-docs/proofline",
+        "demo": "https://mso-docs.github.io/proofline/",
+        "space": "https://huggingface.co/spaces/mackenzietechdocs/proofline"
+      },
+      "linkNotes": "The official event name is KaneCLI Online Hackathon, by TestMu AI, which is distinct from the August 2026 Kane CLI Hackathon entry (Weather Model Fight Club). The live Space is the maintained copy; the frozen hackathon snapshot is https://huggingface.co/spaces/mackenzietechdocs/proofline-kane-hackathon. The Hugging Face collection is https://huggingface.co/collections/mackenzietechdocs/proofline-kane-cli-hackathon-6b07a078d583a7c176650421."
+    },
+    {
       "id": "lexsi",
       "name": "Unlearning vs. Hiding",
       "summary": "An audit of RMU unlearning on Tiny Aya (3.35B): does unlearning remove knowledge or just suppress its expression?",
