@@ -73,6 +73,17 @@
   function shortMonthYear(iso) { var d = iso.split("-"); return MONTHS[+d[1] - 1].slice(0, 3) + " " + d[0]; }
   function setText(sel, text) { document.querySelectorAll(sel).forEach(function (n) { n.textContent = text; }); }
 
+  /* result badge: {status: "final" | "preliminary", label, note}. Preliminary results get a dashed badge and a prefix. */
+  function resultBadge(r) {
+    if (!r || !r.label) return null;
+    var pre = r.status === "preliminary";
+    return el("p", { class: "result" + (pre ? " is-preliminary" : "") }, [
+      pre ? el("span", { class: "result-kicker", text: "Preliminary" }) : null,
+      el("span", { class: "result-label", text: r.label })
+    ]);
+  }
+  function resultNote(r) { return r && r.note ? el("p", { class: "result-note", text: r.note }) : null; }
+
   var ROOT = document.body.getAttribute("data-root") || ".";
   /* [field, label, icon, where]: where "top" = field on the project, "links" = inside project.links */
   var LINK_DEFS = [
@@ -100,9 +111,10 @@
     .then(function (data) {
       var all = (data.projects || []).filter(function (p) { return p.verified; })
         .sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+      var soon = (data.comingSoon || []).slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
       shared(all, data);
-      if (grid) mainPage(data, all);
-      if (hkList) hackathonsPage(all);
+      if (grid) mainPage(data, all, soon);
+      if (hkList) hackathonsPage(all, soon);
     })
     .catch(function () { if (grid) failMsg(grid, "li"); if (hkList) failMsg(hkList, "div"); });
 
@@ -139,7 +151,7 @@
   }
 
   /* ---------- main page: filterable grid and compact timeline ---------- */
-  function mainPage(data, all) {
+  function mainPage(data, all, soon) {
     var total = all.length;
     var filters = document.getElementById("filters");
     var statusEl = document.getElementById("filter-status");
@@ -175,7 +187,10 @@
             el("div", { class: "proj-meta" }, [el("span", { class: "proj-date", text: p.dateLabel })]),
             el("h3", { text: p.name }),
             el("p", { class: "proj-event", text: p.event }),
+            resultBadge(p.result),
             el("p", { class: "sum", text: p.summary }),
+            resultNote(p.result),
+            p.note ? el("p", { class: "fine", text: p.note }) : null,
             cl, ls
           ])
         ])
@@ -188,7 +203,27 @@
       statusEl.textContent = "Showing " + shown.length + " of " + total + " hackathon projects" + (current === "All" ? "." : " in " + current + ".");
     }
     render();
+    comingSoonGrid(soon);
     timeline(all, document.getElementById("timeline-body"));
+  }
+
+  /* upcoming events: a separate list from data.comingSoon, never part of any count */
+  function comingSoonGrid(soon) {
+    var box = document.getElementById("coming-soon");
+    var list = document.getElementById("soon-grid");
+    if (!box || !list || !soon.length) return;
+    list.replaceChildren.apply(list, soon.map(function (e) {
+      var title = e.eventUrl ? el("a", { href: e.eventUrl, rel: "noopener", text: e.event }) : document.createTextNode(e.event);
+      return el("li", {}, [
+        el("article", { class: "card soon-card", "data-id": e.id }, [
+          el("div", { class: "proj-meta" }, [el("span", { class: "tag tag-status", text: e.status || "Coming soon" }), el("span", { class: "proj-date", text: e.dateLabel })]),
+          el("h3", {}, [title]),
+          el("p", { class: "proj-event", text: e.host + (e.eventType ? " \u00b7 " + e.eventType : "") }),
+          el("p", { class: "sum", text: e.summary })
+        ])
+      ]);
+    }));
+    box.hidden = false;
   }
 
   /* compact year-grouped timeline used on the main page */
@@ -214,8 +249,25 @@
   }
 
   /* ---------- /hackathons/: dated list with every link ---------- */
-  function hackathonsPage(all) {
+  function hackathonsPage(all, soon) {
     var frag = document.createDocumentFragment();
+    if (soon && soon.length) {
+      frag.appendChild(el("h2", { class: "hk-year", id: "coming-soon", text: "Coming soon \u00b7 " + soon.length + (soon.length === 1 ? " event" : " events") + " \u00b7 not counted in the totals" }));
+      var sol = el("ol", { class: "hk hk-soon" });
+      soon.forEach(function (e) {
+        var name = e.eventUrl ? el("a", { href: e.eventUrl, rel: "noopener", text: e.event }) : document.createTextNode(e.event);
+        sol.appendChild(el("li", { class: "hk-item is-soon", id: e.id }, [
+          el("div", { class: "hk-when" }, [el("span", { class: "hk-date", text: e.dateLabel }), el("span", { class: "kind", text: e.eventType || "" })]),
+          el("div", { class: "hk-main" }, [
+            el("span", { class: "hk-event", text: e.host }),
+            el("h3", { class: "hk-proj" }, [name]),
+            el("p", { class: "result-row" }, [el("span", { class: "tag tag-status", text: e.status || "Coming soon" })]),
+            el("p", { class: "sum", text: e.summary })
+          ])
+        ]));
+      });
+      frag.appendChild(sol);
+    }
     var byYear = {};
     all.forEach(function (p) { var y = p.date.slice(0, 4); (byYear[y] = byYear[y] || []).push(p); });
     Object.keys(byYear).sort().reverse().forEach(function (y) {
@@ -238,7 +290,10 @@
           el("div", { class: "hk-main" }, [
             evName,
             el("h3", { class: "hk-proj" }, [projName]),
+            resultBadge(p.result),
             el("p", { class: "sum", text: p.summary }),
+            resultNote(p.result),
+            p.note ? el("p", { class: "fine", text: p.note }) : null,
             ls
           ])
         ]));

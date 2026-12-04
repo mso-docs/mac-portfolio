@@ -329,6 +329,27 @@ a.hk-event:hover{text-decoration:underline}
 .hk-main .sum{font-size:15px;line-height:1.55;color:var(--text-2);margin:0 0 12px;max-width:760px}
 .hk-main .proj-links{padding-top:0;gap:8px}
 .hk-main .pill{padding:8px 13px;font-size:12.5px}
+/* result badge (Lexsi / Apart) and coming-soon cards */
+.result{display:flex;width:fit-content;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:4px 0 2px;padding:5px 10px;border-radius:7px;border:1px solid var(--accent-line);background:var(--accent-soft);color:var(--accent);font:600 12.5px/1.35 var(--sans);align-self:flex-start;max-width:100%}
+.result-kicker{font:600 10.5px/1.35 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.result.is-preliminary{border-style:dashed;border-color:var(--line-strong);background:var(--bg-2);color:var(--text-2)}
+.result-note{font:400 12.5px/1.5 var(--sans);color:var(--muted);margin:0 0 6px}
+.tag-result{border-color:var(--accent-line);background:var(--accent-soft);color:var(--accent)}
+.hk-main .result{margin:2px 0 8px}
+.hk-main .result-note{margin:-2px 0 10px}
+.hk-main .fine{margin:-4px 0 12px}
+.proj .fine{margin:0 0 4px}
+.soon{margin:0 0 34px;padding:0 0 30px;border-bottom:1px solid var(--line-strong)}
+.soon-head h3{font:600 28px/1.15 var(--serif);letter-spacing:-.02em}
+.soon-head p{color:var(--muted);margin:8px 0 18px;max-width:640px;font-size:15px}
+.soon-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.soon-card{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;height:100%;border-style:dashed;border-color:var(--line-strong);box-shadow:none;background:var(--surface-2)}
+.soon-card h3{font:600 19px/1.25 var(--serif)}
+.soon-card h3 a{color:var(--text);text-decoration:none}
+.soon-card h3 a:hover{color:var(--accent);text-decoration:underline}
+.soon-card p.sum{font-size:14px;line-height:1.5;color:var(--text-2);margin:2px 0 0}
+.hk-item.is-soon{border-style:dashed;border-color:var(--line-strong);box-shadow:none;background:var(--surface-2)}
+.result-row{margin:2px 0 8px}
 .nav-links a[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
 @media (max-width:700px){
   .hk-item{grid-template-columns:1fr;padding:16px 18px}

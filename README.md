@@ -50,8 +50,14 @@ Notes:
 - `date` (ISO) sorts every list. `dateLabel` is the text shown.
 - Categories must be one of `Research`, `Agents`, `Tools`, `Apps` (see `categoriesOrder`).
 - `image` is optional. Cards without one get neutral art. Screenshots go in `assets/img/`.
+- `note` (optional) is a short muted line under the summary, for example "An independent project, not an official SUSE product."
+- `result` (optional) shows a small badge on the card and on `/hackathons/`: `{ "status": "final" | "preliminary", "label": "Placed in the top 25%", "note": "optional muted line" }`. A `preliminary` result gets a dashed badge and a "Preliminary" prefix. Use only wording the organizer published or that you can confirm, and never an invented rank or score.
 - Set `"verified": false` to keep an entry in the file but hide it everywhere until the event is confirmed.
 - Check each URL before you add it: `curl -s -o /dev/null -w "%{http_code}\n" -L "<url>"`.
+
+## Coming soon
+
+Upcoming events live in a separate top-level `comingSoon` list in [`data/projects.json`](data/projects.json) (fields: `id`, `event`, `host`, `eventType`, `eventUrl`, `date`, `dateLabel`, `dateBasis`, `summary`, `status`). They show in a dashed "Coming soon" section on the main page and at the top of `/hackathons/`, and they are never counted: every count comes only from `projects` entries with `verified: true`. When an event has a public submission, move it into `projects` and delete it from `comingSoon`.
 
 ## Stack
 
