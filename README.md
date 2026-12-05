@@ -1,6 +1,6 @@
 # mac-portfolio
 
-Portfolio of Mackenzie O'Brien, AI safety researcher and builder at Mac Labs AI.
+Portfolio of Mackenzie Arevalo, AI safety researcher and builder at Mac Labs AI.
 
 **Live site → [mso-docs.github.io/mac-portfolio](https://mso-docs.github.io/mac-portfolio/)**
 
