@@ -6,8 +6,8 @@ Portfolio of Mackenzie Arevalo, AI safety researcher and builder at Mac Labs AI.
 
 ## What is on the page
 
-1. **Flagship MCP tools:** DocsNavigator MCP and Docs Navigator MCP: SUSE Edition.
-2. **Research:** Lexsi (unlearning vs. hiding), the Apart AI x Epistemics sprint project, a SPAR Fall 2026 project in progress, and JEPA-style world models research in a research collaboration (in progress), covering time-series event forecasting, calibration when event rates change, and work that builds on KITE. The SPAR and world-models cards are hardcoded in `index.html`. They are not hackathon entries or papers, so they do not change the computed hackathon or paper counts.
+1. **Research:** Lexsi (unlearning vs. hiding), the Apart AI x Epistemics sprint project, a SPAR Fall 2026 project in progress, and JEPA-style world models research in a research collaboration (in progress), covering time-series event forecasting, calibration when event rates change, and work that builds on KITE. The SPAR and world-models cards are hardcoded in `index.html`. They are not hackathon entries or papers, so they do not change the computed hackathon or paper counts.
+2. **Documentation and MCP tools:** DocsNavigator MCP and Docs Navigator MCP: SUSE Edition.
 3. **Hackathon projects:** a filterable grid and a dated timeline, driven by [`data/projects.json`](data/projects.json). The total is computed from that file. The full list with every event, submission, code, and video link is at `/hackathons/`.
 4. **Other Spaces**, **selected earlier work**, and **contact** links.
 
