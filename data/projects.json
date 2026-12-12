@@ -9,6 +9,159 @@
   ],
   "projects": [
     {
+      "id": "neurips-jensun",
+      "name": "JensUn reproduction",
+      "summary": "A reproduction of \"Unlearning That Lasts\" (arXiv 2509.02820). JensUn's own results hold in substance, but on this run GradDiff and NPO forget as well or better while keeping more utility, so the paper's comparative claim is not supported.",
+      "categories": [
+        "Research"
+      ],
+      "event": "Reproduce with ML Intern: NeurIPS 2026 papers",
+      "eventType": "Reproduction hackathon",
+      "eventUrl": "https://huggingface.co/Neurips-2026-MLIntern-Repro",
+      "submissionUrl": "https://huggingface.co/spaces/mackenzietechdocs/repro-2509.02820-jensun",
+      "videoUrl": "",
+      "date": "2026-12-12",
+      "dateLabel": "Nov 30 to Dec 13, 2026",
+      "dateBasis": "official event window Nov 30 to Dec 13, 2026; submissions closed Dec 13 at 11:59 PM AoE; all five submissions completed by Dec 12, 2026",
+      "verified": true,
+      "image": "assets/img/p-neurips-jensun.jpg",
+      "result": {
+        "status": "final",
+        "label": "Partially reproduced"
+      },
+      "links": {
+        "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2509.02820-jensun",
+        "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2509.02820-jensun"
+      }
+    },
+    {
+      "id": "neurips-ltd",
+      "name": "LTD (Forgetting Has Neighbors) reproduction",
+      "summary": "A reproduction of \"Forgetting Has Neighbors\" (arXiv 2605.31317) on CIFAR-100. Local Teacher Distillation's own row matches the paper and has the smallest gap to retraining, but several baseline results are far from the reported values.",
+      "categories": [
+        "Research"
+      ],
+      "event": "Reproduce with ML Intern: NeurIPS 2026 papers",
+      "eventType": "Reproduction hackathon",
+      "eventUrl": "https://huggingface.co/Neurips-2026-MLIntern-Repro",
+      "submissionUrl": "https://huggingface.co/spaces/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors",
+      "videoUrl": "",
+      "date": "2026-12-12",
+      "dateLabel": "Nov 30 to Dec 13, 2026",
+      "dateBasis": "official event window Nov 30 to Dec 13, 2026; submissions closed Dec 13 at 11:59 PM AoE; all five submissions completed by Dec 12, 2026",
+      "verified": true,
+      "image": "assets/img/p-neurips-ltd.jpg",
+      "result": {
+        "status": "final",
+        "label": "Partially reproduced"
+      },
+      "links": {
+        "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors",
+        "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2605.31317-forgetting-has-neighbors"
+      }
+    },
+    {
+      "id": "neurips-clreg",
+      "name": "CLReg reproduction",
+      "summary": "A reproduction of \"Contrastive Representation Shaping for LLM Unlearning\" (arXiv 2601.22028). In three matched TOFU reruns, adding CLReg to SimNPO slows recovery under a fixed relearning attack in every seed, as the paper reports.",
+      "categories": [
+        "Research"
+      ],
+      "event": "Reproduce with ML Intern: NeurIPS 2026 papers",
+      "eventType": "Reproduction hackathon",
+      "eventUrl": "https://huggingface.co/Neurips-2026-MLIntern-Repro",
+      "submissionUrl": "https://huggingface.co/spaces/mackenzietechdocs/repro-2601.22028-clreg",
+      "videoUrl": "",
+      "date": "2026-12-12",
+      "dateLabel": "Nov 30 to Dec 13, 2026",
+      "dateBasis": "official event window Nov 30 to Dec 13, 2026; submissions closed Dec 13 at 11:59 PM AoE; all five submissions completed by Dec 12, 2026",
+      "verified": true,
+      "image": "assets/img/p-neurips-clreg.jpg",
+      "result": {
+        "status": "final",
+        "label": "Reproduced"
+      },
+      "links": {
+        "repo": "https://github.com/Mac-Labs-AI/repro-2601.22028-clreg",
+        "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2601.22028-clreg",
+        "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2601.22028-clreg"
+      }
+    },
+    {
+      "id": "neurips-mindguard",
+      "name": "MindGuard reproduction",
+      "summary": "A reproduction of \"MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support\" (arXiv 2602.00950). The released MindGuard 4B and 8B classifiers reproduce the paper's Table 2 results on the released test set.",
+      "categories": [
+        "Research"
+      ],
+      "event": "Reproduce with ML Intern: NeurIPS 2026 papers",
+      "eventType": "Reproduction hackathon",
+      "eventUrl": "https://huggingface.co/Neurips-2026-MLIntern-Repro",
+      "submissionUrl": "https://huggingface.co/spaces/mackenzietechdocs/repro-2602.00950-mindguard",
+      "videoUrl": "",
+      "date": "2026-12-12",
+      "dateLabel": "Nov 30 to Dec 13, 2026",
+      "dateBasis": "official event window Nov 30 to Dec 13, 2026; submissions closed Dec 13 at 11:59 PM AoE; all five submissions completed by Dec 12, 2026",
+      "verified": true,
+      "image": "assets/img/p-neurips-mindguard.jpg",
+      "result": {
+        "status": "final",
+        "label": "Reproduced"
+      },
+      "links": {
+        "repo": "https://github.com/Mac-Labs-AI/repro-2602.00950-mindguard",
+        "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2602.00950-mindguard",
+        "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2602.00950-mindguard"
+      }
+    },
+    {
+      "id": "neurips-munkey",
+      "name": "MUNKEY reproduction",
+      "summary": "A reproduction of \"Models Designed to Forget\" (arXiv 2603.15033). After key deletion, MUNKEY matches a model retrained without the forgotten images on accuracy; the membership-inference check used 4 reference models instead of the paper's 64.",
+      "categories": [
+        "Research"
+      ],
+      "event": "Reproduce with ML Intern: NeurIPS 2026 papers",
+      "eventType": "Reproduction hackathon",
+      "eventUrl": "https://huggingface.co/Neurips-2026-MLIntern-Repro",
+      "submissionUrl": "https://huggingface.co/spaces/mackenzietechdocs/repro-2603.15033-munkey",
+      "videoUrl": "",
+      "date": "2026-12-12",
+      "dateLabel": "Nov 30 to Dec 13, 2026",
+      "dateBasis": "official event window Nov 30 to Dec 13, 2026; submissions closed Dec 13 at 11:59 PM AoE; all five submissions completed by Dec 12, 2026",
+      "verified": true,
+      "image": "assets/img/p-neurips-munkey.jpg",
+      "result": {
+        "status": "final",
+        "label": "Partially reproduced"
+      },
+      "links": {
+        "repo": "https://github.com/Mac-Labs-AI/repro-2603.15033-munkey",
+        "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2603.15033-munkey",
+        "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2603.15033-munkey"
+      }
+    },
+    {
+      "id": "apart-threat-intel",
+      "name": "Do Errors in an LLM Threat Profile Become Gaps in a Threat Model?",
+      "summary": "A cross-track Apart Research and SL5 sprint entry. An LLM pipeline writes a sourced capability profile of a publicly attributed threat actor, each claim is checked against its sources, and the profile is mapped onto RAND's attack vectors against model weights and SL5 controls to ask whether errors in the profile become wrong gaps in the threat model.",
+      "categories": [
+        "Research"
+      ],
+      "event": "Threat Intelligence & Threat Modelling Hackathon",
+      "eventType": "Research sprint",
+      "eventUrl": "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
+      "submissionUrl": "",
+      "videoUrl": "",
+      "date": "2026-12-06",
+      "dateLabel": "Dec 4 to 6, 2026",
+      "dateBasis": "official sprint page: Friday Dec 4 to Sunday Dec 6, 2026; submitted Dec 7, 2026",
+      "verified": true,
+      "note": "The report and code are not public yet.",
+      "links": {},
+      "linkNotes": "The report, code, and review landing page are not public yet (pending the organizers' review), so no project links are shown. Add public links here once they exist."
+    },
+    {
       "id": "hidden-char-scan",
       "name": "hidden-char-scan",
       "summary": "A command-line detector for hidden format characters, bidirectional controls, and lookalike letters already present in files AI agents read, such as markdown, RPM spec files, and MCP tool descriptors. It reports code points and never rewrites files; it is not a general security auditor.",
@@ -483,30 +636,6 @@
     }
   ],
   "comingSoon": [
-    {
-      "id": "neurips-2026-repro",
-      "event": "Reproduce with ML Intern: NeurIPS 2026 papers",
-      "host": "Hugging Face",
-      "eventType": "Reproduction hackathon",
-      "eventUrl": "https://huggingface.co/Neurips-2026-MLIntern-Repro",
-      "date": "2026-11-30",
-      "dateLabel": "Nov 30–Dec 13, 2026",
-      "dateBasis": "official event window Nov 30–Dec 13, 2026; submissions open Dec 5 and close Dec 13 at 11:59 PM AoE",
-      "summary": "Reproducing the central claims of five NeurIPS 2026 papers with ML Intern, with a verdict for each claim. Submissions open Dec 5.",
-      "status": "Coming soon"
-    },
-    {
-      "id": "apart-threat-intelligence",
-      "event": "Threat Intelligence & Threat Modelling Hackathon",
-      "host": "Apart Research",
-      "eventType": "Research sprint",
-      "eventUrl": "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
-      "date": "2026-12-04",
-      "dateLabel": "Dec 4–6, 2026",
-      "dateBasis": "official sprint page: Friday Dec 4 to Sunday Dec 6, 2026, submissions close Dec 6 at 11:59 PM AoE",
-      "summary": "An Apart Research sprint on using LLMs for threat intelligence and threat modelling against nation-state attackers, co-organized with SL5. I am joining as a participant.",
-      "status": "Coming soon"
-    },
     {
       "id": "apart-agent-attribution",
       "event": "Agent Attribution Hackathon",

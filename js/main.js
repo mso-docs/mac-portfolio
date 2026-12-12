@@ -88,7 +88,7 @@
   /* [field, label, icon, where]: where "top" = field on the project, "links" = inside project.links */
   var LINK_DEFS = [
     ["demo", "Live demo", "globe", "links"], ["videoUrl", "Video", "play", "top"], ["repo", "Code", "github", "links"],
-    ["space", "Space", "hf", "links"], ["listing", "Listing", "glama", "links"],
+    ["space", "Space", "hf", "links"], ["explainer", "Explainer", "hf", "links"], ["listing", "Listing", "glama", "links"],
     ["submissionUrl", "Submission", "doc", "top"], ["eventUrl", "Event page", "link", "top"]
   ];
   function linkFor(p, d) { return d[3] === "top" ? p[d[0]] : (p.links && p.links[d[0]]); }
@@ -280,7 +280,7 @@
         var projLink = (p.links && (p.links.demo || p.links.repo)) || p.submissionUrl;
         var projName = projLink ? el("a", { href: projLink, rel: "noopener", text: p.name }) : document.createTextNode(p.name);
         var ls = el("div", { class: "proj-links" });
-        [["submissionUrl", "Submission", "doc", "top"], ["repo", "Code", "github", "links"], ["space", "Space", "hf", "links"],
+        [["submissionUrl", "Submission", "doc", "top"], ["repo", "Code", "github", "links"], ["space", "Space", "hf", "links"], ["explainer", "Explainer", "hf", "links"],
          ["demo", "Live demo", "globe", "links"], ["videoUrl", "Video", "play", "top"]].forEach(function (d) {
           var u = linkFor(p, d);
           if (u) ls.appendChild(el("a", { class: "pill", href: u, rel: "noopener", "aria-label": d[1] + ": " + p.name }, [icon(d[2]), d[1]]));
