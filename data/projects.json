@@ -30,6 +30,7 @@
         "label": "Partially reproduced"
       },
       "links": {
+        "repo": "https://github.com/Mac-Labs-AI/repro-2509.02820-jensun",
         "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2509.02820-jensun",
         "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2509.02820-jensun"
       }
@@ -56,6 +57,7 @@
         "label": "Partially reproduced"
       },
       "links": {
+        "repo": "https://github.com/Mac-Labs-AI/repro-2605.31317-forgetting-has-neighbors",
         "space": "https://huggingface.co/spaces/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors",
         "explainer": "https://huggingface.co/spaces/mackenzietechdocs/explainer-2605.31317-forgetting-has-neighbors"
       }
