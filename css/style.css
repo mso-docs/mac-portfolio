@@ -259,6 +259,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .contact{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);text-decoration:none;color:var(--text);font:600 15px/1.2 var(--sans);transition:border-color .15s,transform .15s}
 .contact:hover{border-color:var(--accent-fill);transform:translateY(-1px);color:var(--text)}
 .contact .ic{width:26px;height:26px;color:var(--accent)}
+.contact-list > li:last-child:nth-child(odd){grid-column:1 / -1}
 .contact span{display:flex;flex-direction:column;gap:3px}
 .contact small{font:400 12.5px/1.2 var(--sans);color:var(--muted)}
 .site-footer{margin-top:64px;border-top:1px solid var(--line-strong);background:var(--bg-2)}
