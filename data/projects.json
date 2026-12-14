@@ -9,6 +9,27 @@
   ],
   "projects": [
     {
+      "id": "apart-agent-attribution",
+      "name": "Control-Topology Inference Under Friction",
+      "summary": "Can an outside observer infer how an AI agent is overseen from its behavior?",
+      "categories": [
+        "Research",
+        "Agents"
+      ],
+      "event": "Rogue AI: Early Warning & Attribution Hackathon, Track 3: Attribute",
+      "eventType": "Research sprint",
+      "eventUrl": "https://apartresearch.com/sprints/agent-attribution-2026",
+      "submissionUrl": "",
+      "videoUrl": "",
+      "date": "2026-12-13",
+      "dateLabel": "Dec 11 to 13, 2026",
+      "dateBasis": "official sprint page: Friday Dec 11 to Sunday Dec 13, 2026, submissions close Dec 13 at 11:59 PM AoE; submitted Dec 13, 2026",
+      "verified": true,
+      "note": "Submitted; under infohazard review. Details after review.",
+      "links": {},
+      "linkNotes": "Private mention only until Apart's infohazard review is finished. No report, code, Space, Drive, video, or slides links are shown. Add public links here once the review is finished and they are public."
+    },
+    {
       "id": "neurips-jensun",
       "name": "JensUn reproduction",
       "summary": "A reproduction of \"Unlearning That Lasts\" (arXiv 2509.02820). JensUn's own results hold in substance, but on this run GradDiff and NPO forget as well or better while keeping more utility, so the paper's comparative claim is not supported.",
@@ -637,18 +658,5 @@
       "reason": "Not a hackathon entry. It is Mackenzie's own project, built to navigate documentation, and the basis for the SUSE Hack Week 25 edition. Shown as a flagship only."
     }
   ],
-  "comingSoon": [
-    {
-      "id": "apart-agent-attribution",
-      "event": "Agent Attribution Hackathon",
-      "host": "Apart Research",
-      "eventType": "Research sprint",
-      "eventUrl": "https://apartresearch.com/sprints/agent-attribution-2026",
-      "date": "2026-12-11",
-      "dateLabel": "Dec 11–13, 2026",
-      "dateBasis": "official sprint page: Friday Dec 11 to Sunday Dec 13, 2026, submissions close Dec 13 at 11:59 PM AoE",
-      "summary": "An Apart Research sprint on telling human-steered AI agents apart from autonomous ones, co-organized with Abarian. I am joining as a participant.",
-      "status": "Coming soon"
-    }
-  ]
+  "comingSoon": []
 }
